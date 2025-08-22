@@ -1,0 +1,40 @@
+Calculadora Simple
+Una calculadora web básica construida con HTML, CSS y JavaScript que permite realizar operaciones aritméticas básicas como suma, resta, multiplicación y división.
+Características
+
+Interfaz de usuario limpia y responsiva.
+Soporta operaciones aritméticas básicas (+, -, *, /).
+Botón de limpieza para reiniciar la calculadora.
+Manejo de errores para entradas inválidas (como división por cero).
+
+Tecnologías utilizadas
+
+HTML: Estructura de la calculadora.
+CSS: Estilos para una interfaz amigable y responsiva.
+JavaScript: Lógica para manejar las operaciones y la interacción del usuario.
+
+Instalación
+
+Clona este repositorio:git clone https://github.com/tu-usuario/calculadora.git
+
+
+Navega al directorio del proyecto:cd calculadora
+
+
+Abre el archivo index.html en tu navegador web preferido.
+
+Uso
+
+Abre la calculadora en tu navegador.
+Usa los botones numéricos para ingresar números.
+Selecciona una operación (+, -, *, /) usando los botones correspondientes.
+Presiona el botón "=" para obtener el resultado.
+Usa el botón "C" para limpiar la pantalla y comenzar de nuevo.
+
+Estructura del proyecto
+calculadora/
+├── index.html       # Estructura de la página
+├── styles.css       # Estilos de la calculadora
+├── script.js        # Lógica de la calculadora
+└── README.md        # Documentación del proyecto
+
